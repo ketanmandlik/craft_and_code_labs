@@ -5,13 +5,15 @@ import type { MutableRefObject } from 'react'
 import type { Group, ShaderMaterial } from 'three'
 import { gsap } from 'gsap'
 import ParticleMorph from './ParticleMorph'
+import type { Theme } from '../../../utils/theme'
 
-type Controls = { stage: number; x: number; y: number; visible: boolean }
-type Props = { controls: MutableRefObject<Controls>; onReady: () => void; onLoss: () => void }
-function Assembly({controls,onReady,onLoss}:Props) {
+type Controls = { stage: number; x: number; y: number; visible: boolean; theme: number }
+type Props = { controls: MutableRefObject<Controls>; onReady: () => void; onLoss: () => void; theme: Theme }
+function Assembly({controls,onReady,onLoss,theme}:Props) {
   const {advance,size,gl} = useThree()
-  const group = useRef<Group>(null), material = useRef<ShaderMaterial>(null)
+  const group = useRef<Group>(null), material = useRef<ShaderMaterial>(null), offcutsMaterial = useRef<ShaderMaterial>(null)
   const frameClock = useRef(0)
+  const initialTheme = useRef(theme === 'light' ? 1 : 0)
   useEffect(()=>{
     const node=gl.domElement
     const lost=(event:Event)=>{event.preventDefault();onLoss()}
@@ -29,16 +31,19 @@ function Assembly({controls,onReady,onLoss}:Props) {
   },[advance,gl,controls,onLoss,onReady])
   useFrame(()=>{
     if(!group.current || !material.current)return
-    const {x,y,stage}=controls.current, time=frameClock.current
+    const {x,y,stage,theme:targetTheme}=controls.current, time=frameClock.current
     const scale=Math.min(size.width,size.height)/3.85
     group.current.scale.setScalar(scale)
     group.current.rotation.y+=(.05*Math.sin(.24*time)+x*.13+stage*.06-group.current.rotation.y)*.12
     group.current.rotation.x+=(y*.08+.035*Math.sin(.17*time)-group.current.rotation.x)*.12
     material.current.uniforms.stage.value+=(stage-material.current.uniforms.stage.value)*.1
+    const nextTheme=material.current.uniforms.uTheme.value+(targetTheme-material.current.uniforms.uTheme.value)*.16
+    material.current.uniforms.uTheme.value=nextTheme
+    if(offcutsMaterial.current)offcutsMaterial.current.uniforms.uTheme.value=nextTheme
   })
   return <>
     <OrthographicCamera makeDefault near={0.1} far={12000} position={[0,0,6000]} />
-    <group ref={group}><ParticleMorph materialRef={material}/></group>
+    <group ref={group}><ParticleMorph materialRef={material} offcutsMaterialRef={offcutsMaterial} initialTheme={initialTheme.current}/></group>
   </>
 }
 export default function RibbonScene(props:Props){

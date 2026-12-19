@@ -5,7 +5,7 @@ import type { RefObject } from 'react'
 import { vertexShader, fragmentShader } from '../shaders/laminate'
 import { railCount, tau, surface } from './ribbonModel'
 
-export default function ParticleMorph({materialRef}: {materialRef: RefObject<ShaderMaterial | null>}) {
+export default function ParticleMorph({materialRef, offcutsMaterialRef, initialTheme}: {materialRef: RefObject<ShaderMaterial | null>; offcutsMaterialRef: RefObject<ShaderMaterial | null>; initialTheme: number}) {
   const geometry = useMemo(() => {
     const geometry = new InstancedBufferGeometry()
     const positions: number[] = [], indices: number[] = []
@@ -23,7 +23,7 @@ export default function ParticleMorph({materialRef}: {materialRef: RefObject<Sha
     geometry.instanceCount = railCount
     return geometry
   }, [])
-  const uniforms = useMemo(() => ({stage:{value:0}}), [])
+  const uniforms = useMemo(() => ({stage:{value:0}, uTheme:{value:initialTheme}}), [initialTheme])
   // A narrow field of aligned offcuts feeds into the top arc as it is crafted.
   const offcuts = useMemo(() => {
     const vertices: number[] = []
@@ -46,9 +46,9 @@ export default function ParticleMorph({materialRef}: {materialRef: RefObject<Sha
   </mesh>
     <mesh frustumCulled={false}>
       <primitive object={offcuts} attach="geometry"/>
-      <shaderMaterial transparent depthWrite={false} side={DoubleSide} uniforms={uniforms}
+      <shaderMaterial ref={offcutsMaterialRef} transparent depthWrite={false} side={DoubleSide} uniforms={uniforms}
         vertexShader={`uniform float stage; void main(){ vec3 p=position; p.xy*=1.-.22*smoothstep(0.,1.,stage); gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.); }`}
-        fragmentShader={`uniform float stage; void main(){gl_FragColor=vec4(.58,.65,1.,.63*(1.-smoothstep(0.,.94,stage)));}`}/>
+        fragmentShader={`uniform float stage; uniform float uTheme; void main(){vec3 c=mix(vec3(.58,.65,1.),vec3(.18,.38,.92),uTheme);float a=mix(.63,.76,uTheme)*(1.-smoothstep(0.,.94,stage));gl_FragColor=vec4(c,a);}`}/>
     </mesh>
   </group>
 }

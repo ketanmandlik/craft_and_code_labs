@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { ArrowUpRight, ArrowUp, Braces, Database, Layers, Workflow } from 'lucide-react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -125,6 +125,7 @@ function About() {
 type EditorialProps = { onContact: () => void; onChat: () => void }
 
 export default function Editorial({ onContact, onChat }: EditorialProps) {
+  const markId = useId()
   const contact = useRef<HTMLElement>(null)
   useGSAP(() => {
     const media = gsap.matchMedia()
@@ -146,7 +147,7 @@ export default function Editorial({ onContact, onChat }: EditorialProps) {
     }}>
       <div className="ed-kicker"><span>10 / CONTACT</span><span>START A CONVERSATION</span></div>
       <div className="ed-contact-body">
-        <img className="ed-contact-mark" src="/assets/monogram.svg" alt="" loading="lazy" width="420" height="420"/>
+        <svg className="ed-contact-mark" viewBox="0 0 60 48" width="420" height="420" aria-hidden="true"><defs><linearGradient id={markId} x2="100%" y2="100%"><stop stopColor="var(--contact-mark-1)"/><stop offset=".43" stopColor="var(--contact-mark-2)"/><stop offset=".75" stopColor="var(--contact-mark-3)"/><stop offset="1" stopColor="var(--contact-mark-4)"/></linearGradient></defs><path fill={`url(#${markId})`} d="M19 4h20l-4 8H22L12 35h16l-4 9H5a4 4 0 0 1-4-6L14 9q2-5 5-5Zm24 0h10L39 35h20l-4 9H25z"/></svg>
         <h2>LET'S MAKE<br/>SOMETHING<br/><em>EXTRAORDINARY.</em></h2>
         <div className="ed-actions"><button className="ed-primary" onClick={onContact}>TELL US YOUR IDEA <ArrowUpRight size={17}/></button><button className="ed-secondary" onClick={onChat}>CHAT ON WHATSAPP <ArrowUpRight size={15}/></button></div>
       </div>

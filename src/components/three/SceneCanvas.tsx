@@ -1,5 +1,6 @@
 import { Component, lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
+import type { Theme } from '../../utils/theme'
 const RibbonScene = lazy(()=>import('./scenes/RibbonScene'))
 
 class RenderBoundary extends Component<{children:ReactNode; onFailure:()=>void},{failed:boolean}> {
@@ -9,9 +10,10 @@ class RenderBoundary extends Component<{children:ReactNode; onFailure:()=>void},
   render(){return this.state.failed?null:this.props.children}
 }
 
-export default function SceneCanvas({onStageChange}:{onStageChange:(stage:number)=>void}) {
+export default function SceneCanvas({onStageChange, theme}:{onStageChange:(stage:number)=>void; theme:Theme}) {
   const frame=useRef<HTMLDivElement>(null)
-  const controls=useRef({stage:0,x:0,y:0,visible:true})
+  const controls=useRef({stage:0,x:0,y:0,visible:true,theme:theme==='light'?1:0})
+  controls.current.theme=theme==='light'?1:0
   const [enabled,setEnabled]=useState(false), [ready,setReady]=useState(false)
   const [posterStage,setPosterStage]=useState(0)
   const showCanvas=useCallback(()=>setReady(true),[])
@@ -63,6 +65,6 @@ export default function SceneCanvas({onStageChange}:{onStageChange:(stage:number
   },[restorePoster,onStageChange])
   return <div ref={frame} aria-hidden="true" data-scene={ready?'webgl':'poster'} style={{position:'absolute',inset:0,pointerEvents:'none'}}>
     <img fetchPriority="high" alt="" src={posterStage===0?'/assets/sculpture.webp':`/assets/sculpture-${posterStage}.webp`} width="700" height="700" style={{position:'absolute',width:'100%',height:'100%',objectFit:'contain',opacity:ready?0:1,transition:'opacity .35s ease'}}/>
-    {enabled && <RenderBoundary onFailure={restorePoster}><Suspense fallback={null}><RibbonScene controls={controls} onReady={showCanvas} onLoss={restorePoster}/></Suspense></RenderBoundary>}
+    {enabled && <RenderBoundary onFailure={restorePoster}><Suspense fallback={null}><RibbonScene controls={controls} onReady={showCanvas} onLoss={restorePoster} theme={theme}/></Suspense></RenderBoundary>}
   </div>
 }

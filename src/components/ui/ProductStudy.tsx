@@ -5,23 +5,23 @@ const range = (count: number) => Array.from({ length: count }, (_, i) => i)
 
 function Pavilion() {
   return <svg viewBox="0 0 280 180" preserveAspectRatio="xMidYMid slice" className="ex-pavilion" aria-hidden="true">
-    <rect width="280" height="180" fill="#a9b7a5" />
-    <circle cx="204" cy="42" r="21" fill="#ece8ce"/>
-    {range(25).map(i => <path key={i} d={`M0 ${116 + i*2} Q65 ${67+i*2} 135 ${118+i*2} T290 ${100+i*2}`} fill="none" stroke="#7b9384" strokeWidth=".7"/>)}
-    <path d="M0 169 171 116 280 155 280 180H0" fill="#636d58"/>
-    <path d="M43 132V101l98-35 83 25v41l-97 31z" fill="#283e37"/>
-    <path d="m43 101 98-35v42l-98 33z" fill="#c1c3af"/>
-    {range(47).map(i => <path key={i} d={`M${46+i*2} ${102-i*.72}v36`} stroke="#69776c" strokeWidth=".9"/>)}
-    <path d="m32 100 102-43 105 27-108 45z" fill="#eee6c9"/>
-    <path d="m32 100 99 29v5l-99-30zm99 29 108-45v6l-108 44z" fill="#58665a"/>
-    {range(27).map(i => <path key={i} d={`M${39+i*3.75} ${99-i*1.54} l94 25`} stroke="#aea98e" strokeWidth=".65"/>)}
+    <rect width="280" height="180" fill="var(--study-pav-sky)" />
+    <circle cx="204" cy="42" r="21" fill="var(--study-pav-sun)"/>
+    {range(25).map(i => <path key={i} d={`M0 ${116 + i*2} Q65 ${67+i*2} 135 ${118+i*2} T290 ${100+i*2}`} fill="none" stroke="var(--study-pav-wave)" strokeWidth=".7"/>)}
+    <path d="M0 169 171 116 280 155 280 180H0" fill="var(--study-pav-hill)"/>
+    <path d="M43 132V101l98-35 83 25v41l-97 31z" fill="var(--study-pav-wall-d)"/>
+    <path d="m43 101 98-35v42l-98 33z" fill="var(--study-pav-wall-l)"/>
+    {range(47).map(i => <path key={i} d={`M${46+i*2} ${102-i*.72}v36`} stroke="var(--study-pav-rib)" strokeWidth=".9"/>)}
+    <path d="m32 100 102-43 105 27-108 45z" fill="var(--study-pav-roof)"/>
+    <path d="m32 100 99 29v5l-99-30zm99 29 108-45v6l-108 44z" fill="var(--study-pav-eave)"/>
+    {range(27).map(i => <path key={i} d={`M${39+i*3.75} ${99-i*1.54} l94 25`} stroke="var(--study-pav-roof-rib)" strokeWidth=".65"/>)}
   </svg>
 }
 
 function MapArt() {
-  return <svg className="ex-map" viewBox="0 0 180 105" aria-hidden="true"><rect width="180" height="105" fill="#cfd9cb"/>
-    {range(28).map(i => <path key={i} d={`M${-40+i*5} -8 Q ${50+i*3} 34 ${22+i*3} 58 T ${70+i*3} 115`} fill="none" stroke={i%4===0?'#6e8c78':'#a7bba8'} strokeWidth="1.2"/>)}
-    <path d="m13 81 32-21 26 6 36-32 48-10" fill="none" stroke="#f3f3dc" strokeWidth="5"/><circle cx="106" cy="34" r="7" fill="#183f37" stroke="#fff" strokeWidth="2"/>
+  return <svg className="ex-map" viewBox="0 0 180 105" aria-hidden="true"><rect width="180" height="105" fill="var(--study-map-bg)"/>
+    {range(28).map(i => <path key={i} d={`M${-40+i*5} -8 Q ${50+i*3} 34 ${22+i*3} 58 T ${70+i*3} 115`} fill="none" stroke={i%4===0?'var(--study-map-contour-1)':'var(--study-map-contour-2)'} strokeWidth="1.2"/>)}
+    <path d="m13 81 32-21 26 6 36-32 48-10" fill="none" stroke="var(--study-map-route)" strokeWidth="5"/><circle cx="106" cy="34" r="7" fill="var(--study-map-pin)" stroke="#fff" strokeWidth="2"/>
   </svg>
 }
 

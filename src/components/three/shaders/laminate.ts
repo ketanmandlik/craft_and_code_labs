@@ -1,8 +1,12 @@
-import { spectrumMaterial } from './spectrumMaterial'
+import { spectrumMaterial, lightSpectrumMaterial } from './spectrumMaterial'
 
-const shaderColors = spectrumMaterial.map(colors =>
-  colors.map(color => `vec3(${color.map(value => value.toFixed(2)).join(',')})`).join(',')
-)
+const toShaderStops = (material: typeof spectrumMaterial | typeof lightSpectrumMaterial) =>
+  material.map(colors =>
+    colors.map(color => `vec3(${color.map(value => value.toFixed(2)).join(',')})`).join(',')
+  )
+
+const shaderColors = toShaderStops(spectrumMaterial)
+const lightShaderColors = toShaderStops(lightSpectrumMaterial)
 
 export const vertexShader = /* glsl */ `
 attribute float rail;
@@ -47,6 +51,7 @@ void main(){
 }`
 export const fragmentShader = /* glsl */ `
 uniform float stage;
+uniform float uTheme;
 varying vec3 vNormal;
 varying float vRail;
 vec3 coating(vec3 low,vec3 high,vec3 rim,float band,float fringe){
@@ -61,8 +66,8 @@ void main(){
   float top=1.-smoothstep(.12,.42,abs(r.y-.78));
   float edge=1.-smoothstep(.015,.085,abs(r.x-.79));
   float glint=strip*(.66+.34*smoothstep(-1.,.8,r.z))+top*.55+edge*.40;
-  float l=.105+.43*sky+.89*glint+.18*pow(1.-n.z,2.);
   float fresnel=pow(1.-n.z,2.);
+  float l=.105+.43*sky+.89*glint+.18*fresnel;
   float band=smoothstep(-.74,.68,r.x*.78+r.y*.57);
   float fringe=smoothstep(.12,.83,fresnel)*.68;
   vec3 tint=coating(${shaderColors[0]},band,fringe);
@@ -72,5 +77,14 @@ void main(){
   // Keep neutral highlights on the brightest facets so the finish reads as metal.
   float silver=.14+.54*smoothstep(.30,1.22,glint);
   float accent=1.-smoothstep(.35,1.5,abs(vRail-9.5));
-  gl_FragColor=vec4(l*mix(tint,vec3(.90,.93,1.),silver)+accent*.07*tint,1.);
+  vec3 darkColor=l*mix(tint,vec3(.90,.93,1.),silver)+accent*.07*tint;
+
+  vec3 lightTint=coating(${lightShaderColors[0]},band,fringe);
+  lightTint=mix(lightTint,coating(${lightShaderColors[1]},band,fringe),smoothstep(0.,1.,stage));
+  lightTint=mix(lightTint,coating(${lightShaderColors[2]},band,fringe),smoothstep(1.,2.,stage));
+  lightTint=mix(lightTint,coating(${lightShaderColors[3]},band,fringe),smoothstep(2.,3.,stage));
+  float lightL=.20+.38*sky+.66*glint+.14*fresnel;
+  float lightSilver=.08+.36*smoothstep(.36,1.25,glint);
+  vec3 lightColor=lightL*mix(lightTint,vec3(.82,.88,1.),lightSilver)+accent*.08*lightTint;
+  gl_FragColor=vec4(mix(darkColor,lightColor,uTheme),1.);
 }`
