@@ -1,0 +1,1014 @@
+{
+  "brand": "Craft & Code Labs",
+  "status": "Proposed commercial catalogue — owner approval required",
+  "plans": [
+    {
+      "category": "Websites",
+      "name": "Starter",
+      "price": 4999,
+      "timeline": "3–5 working days",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Single-page website",
+          "description": "One public URL with up to five content sections, such as hero, about, services, contact and footer."
+        },
+        {
+          "name": "Template-based design",
+          "description": "Adapt an existing layout to your business colors and supplied branding; no bespoke design."
+        },
+        {
+          "name": "Mobile responsive layout",
+          "description": "Adjust layout for phone, tablet and desktop; test common viewport sizes."
+        },
+        {
+          "name": "Business information",
+          "description": "Publish supplied business name, hours, address and service descriptions."
+        },
+        {
+          "name": "WhatsApp enquiry button",
+          "description": "Open a chat with your supplied number and optional prefilled message; no messaging API."
+        },
+        {
+          "name": "Click-to-call button",
+          "description": "Open the device dialer with your business number."
+        },
+        {
+          "name": "Google Maps integration",
+          "description": "Embed or link to one supplied business location; no custom mapping."
+        },
+        {
+          "name": "Basic SEO setup",
+          "description": "Set title, description, headings and indexability; no ranking guarantee."
+        },
+        {
+          "name": "Social media links",
+          "description": "Link to supplied social profiles."
+        },
+        {
+          "name": "SSL and deployment setup",
+          "description": "Deploy to one supported hosting account and configure HTTPS where available; fees excluded."
+        },
+        {
+          "name": "1 revision round",
+          "description": "One consolidated feedback batch within approved scope."
+        },
+        {
+          "name": "15-day bug-fix support",
+          "description": "Correct reproducible defects in delivered features for 15 calendar days after launch."
+        }
+      ]
+    },
+    {
+      "category": "Websites",
+      "name": "Professional",
+      "price": 9999,
+      "timeline": "5–8 working days",
+      "inherits": "Starter",
+      "features": [
+        {
+          "name": "Up to 8 sections",
+          "description": "Increase the total section allowance to eight, not eight additional sections."
+        },
+        {
+          "name": "Customized UI design",
+          "description": "Adapt section styling and composition to your business rather than using an unchanged template."
+        },
+        {
+          "name": "Brand-specific color palette",
+          "description": "Apply supplied brand colors consistently across components."
+        },
+        {
+          "name": "Product or service showcase",
+          "description": "Display up to 12 supplied items with image, title and description; no checkout."
+        },
+        {
+          "name": "Image gallery",
+          "description": "Display up to 15 supplied images in a responsive gallery."
+        },
+        {
+          "name": "Customer testimonials",
+          "description": "Publish up to six supplied testimonials; no review collection system."
+        },
+        {
+          "name": "Contact enquiry form",
+          "description": "One form with up to six fields and basic validation."
+        },
+        {
+          "name": "Email enquiry integration",
+          "description": "Send form submissions to one configured inbox using a supported provider; fees excluded."
+        },
+        {
+          "name": "Smooth scroll animations",
+          "description": "Add simple reveal and scroll transitions with reduced-motion support."
+        },
+        {
+          "name": "Google Analytics setup",
+          "description": "Connect one customer-owned analytics property, subject to consent requirements."
+        },
+        {
+          "name": "Search Console setup",
+          "description": "Assist with one property verification and sitemap submission."
+        },
+        {
+          "name": "2 revision rounds",
+          "description": "Two total consolidated feedback batches."
+        },
+        {
+          "name": "30-day bug-fix support",
+          "description": "Replace Starter support with 30 calendar days."
+        }
+      ]
+    },
+    {
+      "category": "Websites",
+      "name": "Premium",
+      "price": 19999,
+      "timeline": "10–15 working days",
+      "inherits": "Professional",
+      "features": [
+        {
+          "name": "Up to 12 sections",
+          "description": "Twelve total sections on one public page."
+        },
+        {
+          "name": "Fully custom UI/UX design",
+          "description": "Create a bespoke page composition and responsive visual design for approved content."
+        },
+        {
+          "name": "Premium visual effects",
+          "description": "Add scoped gradients, depth and decorative effects without changing business workflows."
+        },
+        {
+          "name": "Advanced scroll animations",
+          "description": "Implement up to three custom scroll-driven sequences with reduced-motion fallback."
+        },
+        {
+          "name": "Interactive product showcase",
+          "description": "Add category filtering or interactive detail views for up to 20 supplied items; no cart."
+        },
+        {
+          "name": "Booking enquiry form",
+          "description": "Capture requested date, contact and service details; no confirmed reservation or availability engine."
+        },
+        {
+          "name": "Custom form validation",
+          "description": "Validate agreed field rules and show useful errors; server validation where a backend exists."
+        },
+        {
+          "name": "Advanced on-page SEO",
+          "description": "Optimize metadata, headings, image alt text and internal anchors; no ongoing SEO campaign."
+        },
+        {
+          "name": "Structured data setup",
+          "description": "Add appropriate business schema using verified supplied information."
+        },
+        {
+          "name": "Performance optimization",
+          "description": "Optimize images, bundles and loading behavior; no guaranteed score."
+        },
+        {
+          "name": "Up to 2 languages",
+          "description": "Two total languages using customer-approved translations."
+        },
+        {
+          "name": "3 revision rounds",
+          "description": "Three total consolidated feedback batches."
+        },
+        {
+          "name": "60-day bug-fix support",
+          "description": "Sixty calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Websites",
+      "name": "Elite",
+      "price": 34999,
+      "timeline": "15–25 working days",
+      "inherits": "Premium",
+      "features": [
+        {
+          "name": "Up to 15 custom sections",
+          "description": "Fifteen total sections on the public landing page; admin routes are separate."
+        },
+        {
+          "name": "Bespoke Figma UI/UX design",
+          "description": "Design and approve one landing-page concept with desktop and mobile views."
+        },
+        {
+          "name": "Interactive 3D elements",
+          "description": "One scoped interactive scene using agreed assets; complex modeling separately quoted."
+        },
+        {
+          "name": "Cinematic animations",
+          "description": "Up to three coordinated visual sequences; no video production."
+        },
+        {
+          "name": "Light and dark themes",
+          "description": "Two color schemes and a persistent theme selector."
+        },
+        {
+          "name": "Basic CMS",
+          "description": "Edit up to three agreed content types through a simple authenticated interface."
+        },
+        {
+          "name": "Enquiry management dashboard",
+          "description": "One admin role can list, view and update enquiry status; no CRM automation."
+        },
+        {
+          "name": "Database integration",
+          "description": "One database for CMS and enquiries with basic access controls."
+        },
+        {
+          "name": "Up to 3 languages",
+          "description": "Three total languages using supplied translations."
+        },
+        {
+          "name": "Advanced analytics setup",
+          "description": "Configure up to five agreed conversion events in one analytics property."
+        },
+        {
+          "name": "Conversion-focused design",
+          "description": "Place clear calls to action and enquiry paths; no conversion guarantee."
+        },
+        {
+          "name": "4 revision rounds",
+          "description": "Four total consolidated feedback batches."
+        },
+        {
+          "name": "90-day bug-fix support",
+          "description": "Ninety calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Mobile Apps",
+      "name": "App Starter",
+      "price": 34999,
+      "timeline": "3–4 weeks",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Android application",
+          "description": "One React Native Android app; iOS excluded."
+        },
+        {
+          "name": "Up to 5 screens",
+          "description": "Five distinct agreed screen layouts including navigation destinations."
+        },
+        {
+          "name": "Standard UI/UX design",
+          "description": "Use standard components adapted to supplied branding."
+        },
+        {
+          "name": "Business information screens",
+          "description": "Display supplied service and contact information."
+        },
+        {
+          "name": "Basic navigation",
+          "description": "Implement agreed stack or tab navigation."
+        },
+        {
+          "name": "Contact and enquiry features",
+          "description": "Open contact channels or a simple existing enquiry endpoint."
+        },
+        {
+          "name": "WhatsApp integration",
+          "description": "Open WhatsApp chat; no automated messages."
+        },
+        {
+          "name": "Existing API integration",
+          "description": "Connect up to three documented endpoints; no new backend."
+        },
+        {
+          "name": "App icon and splash screen",
+          "description": "Configure supplied logo and basic launch artwork."
+        },
+        {
+          "name": "Play Store submission assistance",
+          "description": "Prepare one release and assist submission in customer account; approval not guaranteed."
+        },
+        {
+          "name": "Source code handover",
+          "description": "Deliver project source after full payment, subject to third-party licenses."
+        },
+        {
+          "name": "30-day bug-fix support",
+          "description": "Thirty calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Mobile Apps",
+      "name": "App Professional",
+      "price": 79999,
+      "timeline": "5–8 weeks",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Android and iOS applications",
+          "description": "One shared React Native codebase with builds for both platforms."
+        },
+        {
+          "name": "Up to 10 screens",
+          "description": "Ten total distinct agreed layouts."
+        },
+        {
+          "name": "Customized UI/UX design",
+          "description": "Brand-specific screens and reusable components."
+        },
+        {
+          "name": "User authentication",
+          "description": "One agreed login method with session handling and logout; provider fees excluded."
+        },
+        {
+          "name": "User profile management",
+          "description": "View and edit basic profile fields."
+        },
+        {
+          "name": "Basic backend development",
+          "description": "One service with up to ten agreed API endpoints for core flows."
+        },
+        {
+          "name": "Database integration",
+          "description": "One database with schema and migrations for agreed features."
+        },
+        {
+          "name": "Push notifications",
+          "description": "Configure one provider and up to two notification event types; fees excluded."
+        },
+        {
+          "name": "Search and filtering",
+          "description": "Search and filter one agreed list."
+        },
+        {
+          "name": "Image upload",
+          "description": "Upload one image type with size and format validation; storage fees excluded."
+        },
+        {
+          "name": "Basic analytics",
+          "description": "Track up to five agreed app events."
+        },
+        {
+          "name": "Store submission assistance",
+          "description": "Assist one release per platform using customer-owned accounts."
+        },
+        {
+          "name": "Source code handover",
+          "description": "Deliver app and custom backend source after full payment."
+        },
+        {
+          "name": "60-day bug-fix support",
+          "description": "Sixty calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Mobile Apps",
+      "name": "App Premium",
+      "price": 149999,
+      "timeline": "8–12 weeks",
+      "inherits": "App Professional",
+      "features": [
+        {
+          "name": "Up to 20 screens",
+          "description": "Twenty total mobile layouts; admin scope agreed separately."
+        },
+        {
+          "name": "Premium Figma UI/UX design",
+          "description": "Design agreed screens and obtain approval before development."
+        },
+        {
+          "name": "Custom backend APIs",
+          "description": "Up to 25 total agreed endpoints with validation and access checks."
+        },
+        {
+          "name": "Web-based admin dashboard",
+          "description": "Up to five admin views for managing agreed app records."
+        },
+        {
+          "name": "Role-based access",
+          "description": "Up to three agreed roles with server-side authorization."
+        },
+        {
+          "name": "Payment gateway integration",
+          "description": "One provider and one payment flow with status verification; fees excluded."
+        },
+        {
+          "name": "Booking or order management",
+          "description": "One workflow with create, view and status updates; not both by default."
+        },
+        {
+          "name": "Location and maps integration",
+          "description": "Display location and map pins; no continuous tracking."
+        },
+        {
+          "name": "Email notifications",
+          "description": "Up to three transactional templates using one provider."
+        },
+        {
+          "name": "Basic reporting dashboard",
+          "description": "Up to three agreed metrics or reports."
+        },
+        {
+          "name": "Up to 2 languages",
+          "description": "Two total languages using approved translations."
+        },
+        {
+          "name": "Cloud deployment setup",
+          "description": "Deploy one production backend environment; infrastructure fees excluded."
+        },
+        {
+          "name": "90-day bug-fix support",
+          "description": "Ninety calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Mobile Apps",
+      "name": "App Enterprise",
+      "price": 299999,
+      "timeline": "12–20+ weeks",
+      "inherits": "App Premium",
+      "features": [
+        {
+          "name": "Custom screen requirements",
+          "description": "Screen count and workflows fixed in a signed proposal, not unlimited."
+        },
+        {
+          "name": "Advanced UI/UX and animations",
+          "description": "Custom design system and agreed interaction animations."
+        },
+        {
+          "name": "Multiple user roles",
+          "description": "Role and permission matrix agreed before development."
+        },
+        {
+          "name": "Real-time communication",
+          "description": "One scoped live messaging or event-update workflow."
+        },
+        {
+          "name": "Live location tracking",
+          "description": "One agreed tracking workflow, permissions and update frequency; maps fees excluded."
+        },
+        {
+          "name": "Advanced payment workflows",
+          "description": "Agreed additional payment states, refunds or reconciliation; provider-dependent."
+        },
+        {
+          "name": "Advanced admin dashboard",
+          "description": "Custom management views and filters within approved scope."
+        },
+        {
+          "name": "Business analytics",
+          "description": "Agreed KPI dashboards and reporting queries."
+        },
+        {
+          "name": "Third-party integrations",
+          "description": "Integrate documented external services listed in proposal."
+        },
+        {
+          "name": "Scalable backend architecture",
+          "description": "Design for agreed traffic and resource targets; no unlimited capacity guarantee."
+        },
+        {
+          "name": "CI/CD pipeline setup",
+          "description": "Automate build and deployment for agreed environments."
+        },
+        {
+          "name": "Security hardening",
+          "description": "Apply access controls, input validation and baseline configuration checks; no certification."
+        },
+        {
+          "name": "Technical documentation",
+          "description": "Provide setup, deployment and API documentation."
+        },
+        {
+          "name": "180-day bug-fix support",
+          "description": "180 calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "SaaS Products",
+      "name": "SaaS Launch",
+      "price": 79999,
+      "timeline": "4–6 weeks",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Requirement analysis",
+          "description": "One discovery workshop and written scope with acceptance criteria."
+        },
+        {
+          "name": "Responsive web application",
+          "description": "Browser-based application for agreed desktop and mobile views."
+        },
+        {
+          "name": "Basic UI/UX design",
+          "description": "Standard reusable components adapted to branding."
+        },
+        {
+          "name": "User registration and login",
+          "description": "One authentication method, session management and logout."
+        },
+        {
+          "name": "Up to 2 user roles",
+          "description": "Two roles with agreed permissions."
+        },
+        {
+          "name": "Single-tenant architecture",
+          "description": "One business or organization per deployment."
+        },
+        {
+          "name": "Basic admin dashboard",
+          "description": "Up to three management views for the core module."
+        },
+        {
+          "name": "One core business module",
+          "description": "One bounded workflow, such as enquiry management, with agreed states."
+        },
+        {
+          "name": "CRUD operations",
+          "description": "Create, read, update and delete agreed records with validation."
+        },
+        {
+          "name": "REST API development",
+          "description": "Up to 12 documented endpoints for agreed workflows."
+        },
+        {
+          "name": "Database design",
+          "description": "One relational schema, constraints and migrations."
+        },
+        {
+          "name": "Basic reporting",
+          "description": "Up to two reports or KPI views."
+        },
+        {
+          "name": "Cloud deployment setup",
+          "description": "One production environment on customer-owned infrastructure."
+        },
+        {
+          "name": "Source code handover",
+          "description": "Deliver custom source after full payment subject to licenses."
+        },
+        {
+          "name": "30-day bug-fix support",
+          "description": "Thirty calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "SaaS Products",
+      "name": "SaaS Growth",
+      "price": 149999,
+      "timeline": "8–12 weeks",
+      "inherits": "SaaS Launch",
+      "features": [
+        {
+          "name": "Custom UI/UX design",
+          "description": "Brand-specific design for agreed web workflows."
+        },
+        {
+          "name": "Up to 3 business modules",
+          "description": "Three total bounded workflows, defined in the proposal."
+        },
+        {
+          "name": "Multi-tenant architecture",
+          "description": "Isolate organization data using agreed tenant-aware access controls; replaces single tenancy."
+        },
+        {
+          "name": "Super admin dashboard",
+          "description": "Platform administrator manages organizations and subscription status."
+        },
+        {
+          "name": "Organization management",
+          "description": "Create, update and deactivate organizations and manage membership."
+        },
+        {
+          "name": "Subscription plan management",
+          "description": "Configure up to three plans and entitlement rules."
+        },
+        {
+          "name": "Payment gateway integration",
+          "description": "One provider for agreed subscription checkout and verified webhooks."
+        },
+        {
+          "name": "Role-based permissions",
+          "description": "Up to four agreed roles with server-side authorization."
+        },
+        {
+          "name": "Email notifications",
+          "description": "Up to five transactional templates; provider fees excluded."
+        },
+        {
+          "name": "Business reporting",
+          "description": "Up to five agreed reports or KPI views."
+        },
+        {
+          "name": "Excel and CSV exports",
+          "description": "Export up to three agreed datasets with access checks."
+        },
+        {
+          "name": "Basic audit logs",
+          "description": "Record agreed create, update and delete events with actor and timestamp."
+        },
+        {
+          "name": "API documentation",
+          "description": "Document agreed endpoints and authentication requirements."
+        },
+        {
+          "name": "60-day bug-fix support",
+          "description": "Sixty calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "SaaS Products",
+      "name": "SaaS Scale",
+      "price": 349999,
+      "timeline": "12–20 weeks",
+      "inherits": "SaaS Growth",
+      "features": [
+        {
+          "name": "Up to 5 business modules",
+          "description": "Five total bounded workflows, agreed before kickoff."
+        },
+        {
+          "name": "Android and iOS companion app",
+          "description": "One shared app with up to ten screens for selected existing workflows."
+        },
+        {
+          "name": "Advanced super admin panel",
+          "description": "Add agreed tenant filters, account controls and platform metrics."
+        },
+        {
+          "name": "Advanced subscription management",
+          "description": "Support agreed upgrades, downgrades and entitlement changes."
+        },
+        {
+          "name": "Automated billing workflows",
+          "description": "Handle agreed renewal events and payment status notifications; provider fees excluded."
+        },
+        {
+          "name": "Push and email notifications",
+          "description": "Configure agreed mobile and email events, up to ten templates total."
+        },
+        {
+          "name": "Advanced analytics dashboard",
+          "description": "Up to eight agreed KPIs with date filters."
+        },
+        {
+          "name": "Custom reports",
+          "description": "Up to five additional scoped report views."
+        },
+        {
+          "name": "Up to 2 languages",
+          "description": "Two total languages using supplied translations."
+        },
+        {
+          "name": "Third-party API integrations",
+          "description": "Up to two documented external services."
+        },
+        {
+          "name": "Background job processing",
+          "description": "Queue and retry agreed asynchronous tasks."
+        },
+        {
+          "name": "Caching and performance optimization",
+          "description": "Optimize agreed slow endpoints and cache appropriate data."
+        },
+        {
+          "name": "CI/CD pipeline",
+          "description": "Automate build and deployment for agreed environments."
+        },
+        {
+          "name": "90-day bug-fix support",
+          "description": "Ninety calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "SaaS Products",
+      "name": "SaaS Enterprise",
+      "price": 599999,
+      "timeline": "20+ weeks",
+      "inherits": "SaaS Scale",
+      "features": [
+        {
+          "name": "Custom business modules",
+          "description": "Module count and acceptance criteria agreed in a signed proposal."
+        },
+        {
+          "name": "Complete web and mobile ecosystem",
+          "description": "Agreed web, admin and mobile workflows; no unlimited screens."
+        },
+        {
+          "name": "Advanced multi-tenant architecture",
+          "description": "Tenant isolation, provisioning and resource design for agreed scale."
+        },
+        {
+          "name": "AI-powered features",
+          "description": "One scoped AI use case with evaluation criteria; model usage fees excluded."
+        },
+        {
+          "name": "Real-time data processing",
+          "description": "One or more explicitly scoped event-driven workflows."
+        },
+        {
+          "name": "Workflow automation",
+          "description": "Automate agreed triggers, actions and approvals."
+        },
+        {
+          "name": "Advanced access control",
+          "description": "Custom permission matrix and agreed audit requirements."
+        },
+        {
+          "name": "Enterprise integrations",
+          "description": "Documented external systems listed in proposal."
+        },
+        {
+          "name": "White-label capabilities",
+          "description": "Tenant-specific logo and colors; custom domains separately scoped."
+        },
+        {
+          "name": "Advanced billing and invoicing",
+          "description": "Agreed invoice and billing workflows; statutory compliance separately assessed."
+        },
+        {
+          "name": "Infrastructure monitoring",
+          "description": "Configure agreed metrics and alerts; no staffed 24/7 operations."
+        },
+        {
+          "name": "Backup and recovery setup",
+          "description": "Configure scheduled backups and one agreed restore test; storage fees excluded."
+        },
+        {
+          "name": "Security hardening",
+          "description": "Baseline access, configuration and dependency checks; no penetration test or certification."
+        },
+        {
+          "name": "Complete technical documentation",
+          "description": "Architecture, setup, API and operational handover documentation."
+        },
+        {
+          "name": "180-day bug-fix support",
+          "description": "180 calendar days for delivered defects."
+        }
+      ]
+    },
+    {
+      "category": "Maintenance",
+      "name": "Website Care",
+      "price": 999,
+      "timeline": "Monthly",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Website health checks",
+          "description": "Monthly check of homepage availability, key links and contact flow."
+        },
+        {
+          "name": "Minor content updates",
+          "description": "Replace supplied text or images in existing sections."
+        },
+        {
+          "name": "Up to 1 hour of changes",
+          "description": "One shared monthly hour for requested edits, testing and deployment."
+        },
+        {
+          "name": "Broken link checks",
+          "description": "Monthly scan of public links and report broken destinations."
+        },
+        {
+          "name": "Basic technical support",
+          "description": "Email or WhatsApp during business hours; initial response target two business days."
+        }
+      ]
+    },
+    {
+      "category": "Maintenance",
+      "name": "Website Growth",
+      "price": 2499,
+      "timeline": "Monthly",
+      "inherits": "Website Care",
+      "features": [
+        {
+          "name": "Up to 3 hours of changes",
+          "description": "Three total shared monthly hours, replacing the one-hour allowance."
+        },
+        {
+          "name": "Product and gallery updates",
+          "description": "Replace or add supplied items within existing gallery structure and hour allowance."
+        },
+        {
+          "name": "Performance monitoring",
+          "description": "Monthly review of page load indicators and obvious regressions."
+        },
+        {
+          "name": "Monthly analytics report",
+          "description": "One summary of available traffic and enquiry events from configured analytics."
+        },
+        {
+          "name": "Priority support",
+          "description": "Initial response target one business day during support hours."
+        }
+      ]
+    },
+    {
+      "category": "Maintenance",
+      "name": "Mobile App Care",
+      "price": 4999,
+      "timeline": "Monthly",
+      "inherits": null,
+      "features": [
+        {
+          "name": "App health monitoring",
+          "description": "Weekly review of available crash reports and key app flows."
+        },
+        {
+          "name": "Up to 4 development hours",
+          "description": "Four shared monthly hours for investigation, coding, testing and release work."
+        },
+        {
+          "name": "Minor UI changes",
+          "description": "Small text, color or alignment changes in existing screens within allowance."
+        },
+        {
+          "name": "Dependency maintenance",
+          "description": "Review compatible dependency patches; major upgrades excluded."
+        },
+        {
+          "name": "Crash investigation",
+          "description": "Triage reported crashes using available logs and reproduce where possible."
+        },
+        {
+          "name": "Release assistance",
+          "description": "Assist one routine release per month within allowance; store approval excluded."
+        }
+      ]
+    },
+    {
+      "category": "Maintenance",
+      "name": "SaaS Product Care",
+      "price": 9999,
+      "timeline": "Monthly",
+      "inherits": null,
+      "features": [
+        {
+          "name": "Application health monitoring",
+          "description": "Weekly availability review, key page checks, error logs and basic resource usage where accessible; no staffed 24/7 monitoring."
+        },
+        {
+          "name": "Up to 8 development hours",
+          "description": "Eight shared monthly hours for approved investigation, coding, testing and deployment; unused hours expire."
+        },
+        {
+          "name": "API and database monitoring",
+          "description": "Weekly review of available API errors, latency, database connectivity, slow queries and storage usage; major scaling excluded."
+        },
+        {
+          "name": "Security updates",
+          "description": "Monthly vulnerability review and compatible patches within allowance; no penetration testing or major migrations."
+        },
+        {
+          "name": "Backup verification",
+          "description": "Weekly check of configured backup status and monthly sample restore verification where supported; storage and disaster recovery excluded."
+        },
+        {
+          "name": "Minor enhancements",
+          "description": "Small changes to existing forms, filters, validation or UI within eight-hour allowance; no new modules."
+        },
+        {
+          "name": "Priority technical support",
+          "description": "Email or WhatsApp during agreed business hours; initial response target four business hours, not resolution guarantee."
+        }
+      ]
+    }
+  ],
+  "addons": [
+    {
+      "name": "Additional website section",
+      "price": 999,
+      "description": "One existing-style content section with supplied copy and images."
+    },
+    {
+      "name": "Additional website page",
+      "price": 2499,
+      "description": "One standard public page using existing design system."
+    },
+    {
+      "name": "Additional mobile app screen",
+      "price": 2999,
+      "description": "One simple screen using existing components and APIs."
+    },
+    {
+      "name": "Business logo design",
+      "price": 1999,
+      "description": "One concept and one revision; basic digital exports."
+    },
+    {
+      "name": "Custom Figma website design",
+      "price": 4999,
+      "description": "One landing page design, desktop and mobile, one revision."
+    },
+    {
+      "name": "Custom mobile UI/UX design",
+      "price": 14999,
+      "description": "Up to ten agreed screen designs, one revision."
+    },
+    {
+      "name": "QR code business branding",
+      "price": 999,
+      "description": "One branded static QR artwork for supplied URL; scan test."
+    },
+    {
+      "name": "Website multilingual support",
+      "price": 2999,
+      "description": "One additional language using supplied translations."
+    },
+    {
+      "name": "Mobile multilingual support",
+      "price": 4999,
+      "description": "One additional language using supplied translations."
+    },
+    {
+      "name": "Advanced website animations",
+      "price": 4999,
+      "description": "One scoped custom animation sequence."
+    },
+    {
+      "name": "Interactive 3D website elements",
+      "price": 9999,
+      "description": "One simple interactive scene using supplied or basic assets."
+    },
+    {
+      "name": "Booking enquiry integration",
+      "price": 4999,
+      "description": "One enquiry form and notification destination; no booking engine."
+    },
+    {
+      "name": "Payment gateway integration",
+      "price": 9999,
+      "description": "One provider and one checkout flow with status verification."
+    },
+    {
+      "name": "WhatsApp Business API integration",
+      "price": 9999,
+      "description": "One provider and one approved message workflow; fees excluded."
+    },
+    {
+      "name": "Push notification integration",
+      "price": 7999,
+      "description": "One provider and up to two event types."
+    },
+    {
+      "name": "Basic CMS integration",
+      "price": 9999,
+      "description": "One admin role and up to three editable content types."
+    },
+    {
+      "name": "Custom admin dashboard",
+      "price": 24999,
+      "description": "Up to five agreed management views."
+    },
+    {
+      "name": "AI chatbot integration",
+      "price": 14999,
+      "description": "One scoped chatbot using agreed content and provider; usage fees excluded."
+    },
+    {
+      "name": "Custom AI automation",
+      "price": 24999,
+      "description": "One agreed trigger-to-action workflow; usage fees excluded."
+    },
+    {
+      "name": "Website speed optimization",
+      "price": 4999,
+      "description": "Review and optimize one page; no guaranteed score."
+    },
+    {
+      "name": "Advanced SEO setup",
+      "price": 7999,
+      "description": "One site technical and on-page setup; no ongoing campaign."
+    },
+    {
+      "name": "Additional SaaS business module",
+      "price": 24999,
+      "description": "One simple bounded workflow with agreed data, screens and APIs."
+    }
+  ],
+  "terms": [
+    "All prices are indicative starting prices in INR; final scope, price and timeline require a signed proposal. Applicable taxes and third-party charges are separate.",
+    "Inherited features are included unless replaced by a higher total limit or a different architecture. No unlimited screens, modules, integrations or revisions.",
+    "Customer supplies approved content, translations, assets, access and accounts. Timelines begin after scope approval, advance and inputs; delays may extend delivery.",
+    "Development support covers reproducible defects in delivered scope, not new features, third-party outages or customer changes.",
+    "Maintenance covers one agreed application or website and one production environment. Monitoring means scheduled review of available metrics, not continuous staffed operations.",
+    "Proposed support hours: Monday–Friday, 10 AM–6 PM IST, excluding holidays. Response targets are acknowledgements, not resolution SLAs. Mobile App Care response target: one business day.",
+    "Monthly development allowances include investigation, implementation, testing and deployment; no rollover. Routine scheduled checks and reports are included separately; remediation consumes allowance. Additional work only after written quote approval.",
+    "Backup verification requires existing configured backups and safe restore environment. Hosting, storage, API, messaging, store and payment fees excluded.",
+    "Website payments: 50% advance, 50% before launch. Mobile/SaaS: 30% kickoff, 30% design approval, 30% development/UAT, 10% before launch.",
+    "Source handover after full payment, subject to third-party licenses. No guaranteed app store approval, SEO rankings, uptime or revenue."
+  ]
+}
